@@ -1,53 +1,174 @@
-<!-- RAINBOW LINE TOP -->
+<!-- HEADER -->
 <img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/line-neon.gif" width="100%">
 
-
-<p align="center" ><img  src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 100px></p>
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=DilshanAberathna&label=Profile%20views&color=0e75b6&style=flat" alt="scar1109" /> </p>
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&color=00FF41&size=28&center=true&vCenter=true&width=700&height=100&lines=%24+whoami;Rawishka+Dilshan+%7C+SOC+Analyst;Threat+Hunter+%7C+Vulnerability+Researcher;Offensive+Security+Enthusiast;Building+Tools+to+Defend+%26+Attack" alt="Typing SVG">
+</div>
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Hi+%F0%9F%91%8B%2C+I%27m+Rawishka+Dilshan;Cyber+Security+Undergraduate,;Entry-Level+Ethical-Hacker+Developer,;CTF+Newbie,;Active+Learner/Researcher,;Love+to+learn+new+stuffs..<3">
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=DilshanAberathna&label=Profile%20Views&color=00ff41&style=flat-square" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/DilshanAberathna?label=Followers&style=flat-square&color=00ff41" alt="Followers"/>
 </p>
-<!-- Tech Stack -->
+
+<img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/line-neon.gif" width="100%">
+
+<!-- ABOUT -->
+## `> cat /etc/about_me`
+
+```yaml
+name: Rawishka Dilshan
+role: SOC Analyst
+location: Colombo, Sri Lanka
+focus:
+  - Threat Detection & Incident Response
+  - Vulnerability Research & Exploit Development
+  - Network Traffic Analysis & Forensics
+  - Offensive Security & Penetration Testing
+  - Security Automation & Tooling
+currently:
+  working_on: CVE research, detection engineering, security tooling
+  learning: Advanced threat hunting, malware analysis, cloud security
+  exploring: AI-driven surveillance systems, CI/CD security
+motto: "Defend what you understand. Break what you don't."
+```
+
+<img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/line-neon.gif" width="100%">
+
+<!-- SECURITY ARSENAL -->
+## `> ls /opt/security-tools/`
+
 <div align="center">
 
-<table align="center">
-<tr border="none">
-<td width="50%" align="left">
-  
-- 🔭 I’m currently working on **Test**
-   
-- 🌱 I’m currently learning **Networking**
+### Offensive Security & Pentesting
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logo=nmap&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Hashcat](https://img.shields.io/badge/Hashcat-5C2D91?style=for-the-badge&logoColor=white)
+![Nikto](https://img.shields.io/badge/Nikto-000000?style=for-the-badge&logoColor=white)
 
-- 🧑‍🎓 I’m an Undergraduate at **SLTC**
+### Blue Team & SOC
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
+![Elastic](https://img.shields.io/badge/Elastic_SIEM-005571?style=for-the-badge&logo=elastic&logoColor=white)
+![YARA](https://img.shields.io/badge/YARA-FF0000?style=for-the-badge&logoColor=white)
+![Snort](https://img.shields.io/badge/Snort-FF0000?style=for-the-badge&logoColor=white)
+![TheHive](https://img.shields.io/badge/TheHive-FFC107?style=for-the-badge&logoColor=black)
+![VirusTotal](https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white)
 
-- 💬 Ask me about **Anything😎**
+### Network & Forensics
+![Scapy](https://img.shields.io/badge/Scapy-2496ED?style=for-the-badge&logoColor=white)
+![tcpdump](https://img.shields.io/badge/tcpdump-000000?style=for-the-badge&logoColor=white)
+![Volatility](https://img.shields.io/badge/Volatility-4B0082?style=for-the-badge&logoColor=white)
+![Autopsy](https://img.shields.io/badge/Autopsy-1A1A2E?style=for-the-badge&logoColor=white)
 
-- 📫 How to reach me **drawishka@gmail.com**
-  
-- ⚡ Fun fact **Call me as ..... (Google it)**
+</div>
 
-  </td>
-<td width="50%" align="center">
+<img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/line-neon.gif" width="100%">
 
-  <img align="center" alt="Coding" width="450" src="https://repository-images.githubusercontent.com/588181932/e36ec678-7984-4cdd-8e4c-a3932772ff8e">
+<!-- LANGUAGES & DEV -->
+## `> cat /proc/languages`
 
-  
-  </td>
+<div align="center">
+
+### Languages & Scripting
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Platforms & Infrastructure
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+</div>
+
+<img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/line-neon.gif" width="100%">
+
+<!-- FEATURED PROJECTS -->
+## `> ls ~/projects --highlight`
+
+<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [`offsec-CVE-2025-29891`](https://github.com/DilshanAberathna/offsec-CVE-2025-29891)
+Apache Camel RCE exploit research & reproduction from OffSec labs. Vulnerability analysis and proof-of-concept development.
+
+`Python` `CVE Research` `RCE`
+
+</td>
+<td width="50%" valign="top">
+
+### [`Simple_Network_Sniffer`](https://github.com/DilshanAberathna/Simple_Network_Sniffer)
+HTTP traffic sniffer built with Scapy for real-time packet capture and analysis on target network interfaces.
+
+`Python` `Scapy` `Network Analysis`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [`argus`](https://github.com/DilshanAberathna/argus)
+Facial and body feature mapping system for real-time individual tracking in surveillance environments.
+
+`JavaScript` `Computer Vision` `Surveillance`
+
+</td>
+<td width="50%" valign="top">
+
+### [`CI-CD-Pipeline`](https://github.com/DilshanAberathna/CI-CD-Pipeline_github-Actions)
+Automated CI/CD pipeline using GitHub Actions — exploring secure DevOps and pipeline security.
+
+`JavaScript` `GitHub Actions` `DevSecOps`
+
+</td>
 </tr>
 </table>
-
-## 💻 Tech Stack ⚡
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) ![Kali](https://img.shields.io/badge/Kali-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 </div>
 
-<!-- Socials -->
+<img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/line-neon.gif" width="100%">
+
+<!-- GITHUB STATS -->
+## `> neofetch --github`
+
 <div align="center">
-  
-## 🌐 Connect with Me 🍬
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/rawishkadilshan) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)]([https://facebook.com/technologyhell](https://www.facebook.com/profile.php?id=100073837133903&mibextid=ZbWKwL)) ![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/rawishka-dilshan) ![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white) ![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=DilshanAberathna&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9" alt="GitHub Stats"/>
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=DilshanAberathna&theme=chartreuse-dark&hide_border=true&background=0d1117&stroke=00ff41&ring=00ff41&fire=00ff41&currStreakLabel=00ff41" alt="GitHub Streak"/>
+</div>
+
+<div align="center">
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DilshanAberathna&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9" alt="Top Languages"/>
+</div>
+
+<img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/line-neon.gif" width="100%">
+
+<!-- CONNECT -->
+## `> ./connect.sh`
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rawishka-dilshan)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white)](https://ravishkadilshan.com)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/rawishkadilshan)
+[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/u/rawi_D)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100073837133903)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:drawishka@gmail.com)
 
 </div>
 
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00ff41&height=80&section=footer" width="100%"/>
+</div>
